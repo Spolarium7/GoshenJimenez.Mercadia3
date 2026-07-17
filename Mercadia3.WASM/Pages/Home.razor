@@ -1,0 +1,44 @@
+﻿@page "/"
+@using System.Net.Http.Json
+@inject HttpClient Http
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+@{
+    if(products == null)
+    {
+        <p>Loading products...</p>
+    }
+    else if(products.Count == 0)
+    {
+        <p>No products available.</p>
+    }
+    else
+    {
+        <h2>Products</h2>
+        foreach (var product in products)
+        {
+            <div>
+                <h3>@product.Name</h3>
+                <p>Price: @product.Price</p>
+            </div>
+        }
+    }
+}
+
+
+
+@code {
+    private List<ProductDto>? products = null;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Fetch products from the API
+        products = await Http.GetFromJsonAsync<List<ProductDto>>("http://localhost:5073/api/products");
+        StateHasChanged();    
+    }
+}

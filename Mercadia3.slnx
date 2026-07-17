@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Mercadia3.Api/Mercadia3.Api.csproj" />
+  <Project Path="Mercadia3.Contracts/Mercadia3.Contracts.csproj" />
+  <Project Path="Mercadia3.WASM/Mercadia3.WASM.csproj" />
+</Solution>

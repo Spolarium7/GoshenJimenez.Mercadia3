@@ -1,0 +1,11 @@
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\bin\Debug\net10.0\Mercadia3.Contracts.deps.json
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\bin\Debug\net10.0\Mercadia3.Contracts.dll
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\bin\Debug\net10.0\Mercadia3.Contracts.pdb
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.AssemblyInfoInputs.cache
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.AssemblyInfo.cs
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.dll
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\refint\Mercadia3.Contracts.dll
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\Mercadia3.Contracts.pdb
+C:\Users\Goshen\Documents\CSM\GoshenJImenez.Mercdia3\GoshenJimenez.Mercadia3\Mercadia3.Contracts\obj\Debug\net10.0\ref\Mercadia3.Contracts.dll
